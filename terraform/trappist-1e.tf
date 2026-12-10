@@ -74,6 +74,7 @@ data "ct_config" "trappist1e" {
       volume_linux_device = hcloud_volume.trappist1e.linux_device,
     }),
     file("butane/docker-mount.yaml"),
+    file("butane/hetzner-ipv6.yaml"),
   ]
 }
 
